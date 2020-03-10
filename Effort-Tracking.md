@@ -28,3 +28,8 @@ Type of Work: Analysis
 Task: Scenario creation:
 Duration: 30 mins
 Type of Work: Operation
+
+**Week 4**
+Task: Overview of requirements
+Duration: 1 hour
+Type of Work: Review
