@@ -34,7 +34,7 @@ Task: Overview of requirements
 Duration: 1 hour
 Type of Work: Review
 
-**Date 05.12.2020**,
+**Date 05.12.2020**
 Task: Finalize Requirements Elicitation
 Duration: 4 hours
 Type of Work: Documentation
