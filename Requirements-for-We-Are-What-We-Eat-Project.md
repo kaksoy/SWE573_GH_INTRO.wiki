@@ -6,7 +6,7 @@ and Nutrition Level Calculation of the Ingredients in Recipes_**
 1. Users and members shall be able to call the website.
 2. 5 Categories (breakfast, dessert, appetizers etc) shall be shown on the home page of the website.
 3. When each 5 categories are selected seperately, top 5 “recommended/liked” recipes under each category shall be shown.
-4. Users and members shall be able to search recipes by typing food/meal name, company name and location info on search box.
+4. Users and members shall be able to search by typing food/meal name, other profiles, company name and location info on search box.
 5. Users and members shall be able to view detailed ingredient list and the directions of the recipes by selecting the interested recipe.
 6. In order to create a recipe, comment under a recipe and read comments under recipes; a user shall be able to create an account (to become a member).
 7. User shall become a member by providing her/his Name, Family Name, E-mail address, Password, Phone Number for account creation.
